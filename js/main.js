@@ -17,7 +17,7 @@ function chatsScreen(){
   var d=[['Grup Umum','Bagas: nanti malam jadi?','21.04',3,'#21c063','G'],
     ['Dina','Foto sekali lihat','20.59',1,'#0ea5a0','D'],
     ['Rafz AI','Siap! Ini ucapannya 🎉','20.41',0,'ai'],
-    ['Mama','Jangan lupa makan ya','19.12',0,'#7bc67e','M'],
+    ['Mama','JANGAN LUPA DAHARR HEEH','19.12',0,'#7bc67e','M'],
     ['Kelas XI IPA','Tugas dikumpul besok','18.30',12,'#2e9e6b','K'],
     ['Bagas','Sip 👍','17.05',0,'#5cc48a','B'],
     ['Tim Futsal','Latihan Sabtu jam 4','16.20',2,'#0e9d4c','T']];
